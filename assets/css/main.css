@@ -1,0 +1,12 @@
+@import url('./global/typo.css');
+@import url('./global/variables.css');
+@import url('./global/reset.css');
+
+@import url('./layouts/grid.css');
+@import url('./layouts/container.css');
+@import url('./layouts/navbar.css');
+@import url('./layouts/footer.css');
+
+@import url('./components/sidebar.css');
+@import url('./components/dropdown.css');
+@import url('./components/toggleBtn.css');

@@ -1,0 +1,16 @@
+body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-areas: 
+    "sidebar navbar"
+    "sidebar main"
+    "sidebar footer";
+}
+
+@media(max-width: 800px){
+    body {
+        grid-template-columns: 1fr;
+    }
+}

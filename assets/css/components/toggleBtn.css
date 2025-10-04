@@ -1,0 +1,15 @@
+#toggle-btn {
+    margin-left: auto;
+    border: none;
+    border-radius: .5em;
+    background: none;
+    cursor: pointer;
+
+    > svg{
+        transition: rotate 150ms ease;
+    }
+}
+
+#toggle-btn.rotate svg {
+    rotate: 180deg;
+}

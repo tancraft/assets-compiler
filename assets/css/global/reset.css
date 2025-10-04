@@ -1,0 +1,70 @@
+*,:before,:after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+    font-size: var(--default-font-size);
+    font-family: var(--font-family);
+    color: rgb(var(--dark-color));
+}
+
+body {
+    background-color: #fff;
+    line-height: 1.5;
+}
+
+h1, h2, h3, h4, h5, h6, p, a, li, label, input, textarea {
+    text-align: left;
+    color: rgb(var(--dark-color));
+    font-weight: normal;
+}
+
+a,
+a:visited {
+    text-decoration: none;
+    color: inherit; /* hérite de la couleur du texte par défaut */
+}
+
+img,
+picture,
+video {
+    display: block;
+    max-width: 100%;
+    height: auto; /* correction du max-height pour éviter de couper les images */
+}
+
+ul,
+ol {
+    list-style-type: none;
+}
+
+button,
+input,
+textarea,
+select {
+    font-family: inherit;
+    font-size: inherit;
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * ,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
